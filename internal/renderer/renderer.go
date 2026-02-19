@@ -9,7 +9,7 @@ import (
 	"github.com/golang/freetype/truetype"
 	"golang.org/x/image/font"
 
-	"carbonizer/internal/highlighter"
+	"carb/internal/highlighter"
 )
 
 type Config struct {

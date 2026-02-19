@@ -1,4 +1,4 @@
-module carbonizer
+module carb
 
 go 1.25.6
 

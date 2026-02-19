@@ -1,4 +1,4 @@
-# Carbonizer
+# Carb
 
 A CLI tool to generate beautiful code screenshots with syntax highlighting.
 
@@ -7,38 +7,38 @@ A CLI tool to generate beautiful code screenshots with syntax highlighting.
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/carbonizer.git
-cd carbonizer
+git clone https://github.com/RiccardoEudizi/carb.git
+cd carb
 go install
 ```
 
 ### Pre-built Binary
 
-Download the latest release for your platform from the [releases page](https://github.com/yourusername/carbonizer/releases).
+Download the latest release for your platform from the [releases page](https://github.com/RiccardoEudizi/carb/releases).
 
 ## Usage
 
 ```bash
-carbonizer <file> [flags]
+carb <file> [flags]
 ```
 
 ### Examples
 
 ```bash
 # Basic usage
-carbonizer main.go
+carb main.go
 
 # Custom output file
-carbonizer app.ts -o screenshot.png
+carb app.ts -o screenshot.png
 
 # Specify theme
-carbonizer code.py -t monokai
+carb code.py -t monokai
 
 # Custom background color
-carbonizer script.js -b "#1e1e2e"
+carb script.js -b "#1e1e2e"
 
 # Adjust font size
-carbonizer file.ts -s 16
+carb file.ts -s 16
 ```
 
 ### Flags
@@ -66,7 +66,7 @@ TypeScript, JavaScript, Go, Python, Rust, Java, C, C++, Ruby, Swift, Kotlin, PHP
 ## Building
 
 ```bash
-go build -o carbonizer .
+go build -o carb .
 ```
 
 ## License

@@ -7,8 +7,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"carbonizer/internal/highlighter"
-	"carbonizer/internal/renderer"
+	"carb/internal/highlighter"
+	"carb/internal/renderer"
 )
 
 var (
@@ -22,7 +22,7 @@ var (
 )
 
 var rootCmd = &cobra.Command{
-	Use:   "carbonizer <file>",
+	Use:   "carb <file>",
 	Short: "Generate beautiful code screenshots",
 	Long:  "Carbonizer creates beautiful images from source code files with syntax highlighting.",
 	Args:  cobra.ExactArgs(1),
