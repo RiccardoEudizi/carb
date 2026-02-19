@@ -12,10 +12,6 @@ cd carb
 go install
 ```
 
-### Pre-built Binary
-
-Download the latest release for your platform from the [releases page](https://github.com/RiccardoEudizi/carb/releases).
-
 ## Usage
 
 ```bash
